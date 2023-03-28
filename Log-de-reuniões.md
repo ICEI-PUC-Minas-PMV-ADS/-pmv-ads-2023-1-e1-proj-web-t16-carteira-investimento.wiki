@@ -5,3 +5,5 @@
 * Elaboração dos Requisitos funcionais e não funcionais: Lucas Marinho e Paulo Henrique
 * Início do template padrão: Caê Moreira
 
+**Encontro de 27/03/2023**
+
